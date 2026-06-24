@@ -98,3 +98,43 @@ p{
         padding:40px 25px;
     }
 }
+.divider{
+    width:120px;
+    height:2px;
+    margin:20px auto;
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #c7ab73,
+        transparent
+    );
+}
+
+.message{
+    margin-top:20px;
+    font-size:1.05rem;
+    line-height:1.8;
+    color:#555;
+}
+
+.message-small{
+    margin-top:12px;
+    color:#888;
+    font-size:.95rem;
+}
+
+.card{
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
