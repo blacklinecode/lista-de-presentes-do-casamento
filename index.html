@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Presentes - Rakell & Emerson</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="hero-card">
+      <p class="upper-text">LISTA DE PRESENTES DE CASAMENTO</p>
+
+      <h1 class="names">
+        Rakell <span>&</span> Emerson
+      </h1>
+
+      <div class="date-box">
+        <span></span>
+        <strong>14 . 03 . 2026</strong>
+        <span></span>
+      </div>
+
+      <p class="hero-message">
+        Criamos esta lista com carinho para quem deseja nos presentear neste momento tão especial.
+      </p>
+    </div>
+  </header>
+
+  <section class="toolbar">
+    <div class="toolbar-text">
+      <h2>Escolha um presente</h2>
+      <p>Ao reservar, o item ficará indisponível para outros convidados.</p>
+    </div>
+
+    <div class="ordenar-box">
+      <label for="ordenar">Ordenar:</label>
+      <select id="ordenar">
+        <option value="az">A-Z</option>
+        <option value="za">Z-A</option>
+      </select>
+    </div>
+  </section>
+
+  <main id="lista-presentes" class="container"></main>
+
+  <footer class="footer-premium">
+    <div class="footer-card">
+      <p>
+        "Sua presença é o nosso maior presente. Mas, se desejar contribuir via PIX, ficaremos muito felizes."
+      </p>
+
+      <button id="btn-abrir-pix" class="btn-presentear btn-pix">
+        Presentear via PIX
+      </button>
+    </div>
+  </footer>
+
+  <div id="modal-reserva" class="modal">
+    <div class="modal-content">
+      <button class="modal-close" id="btn-cancelar" type="button">×</button>
+
+      <p class="modal-label">Reservar presente</p>
+      <h2 id="modal-titulo">Confirmar escolha</h2>
+      <p id="modal-subtitulo"></p>
+
+      <input type="text" id="input-nome-convidado" placeholder="Digite seu nome completo">
+
+      <button id="id-confirmar-reserva" class="btn-primario">
+        Confirmar reserva
+      </button>
+    </div>
+  </div>
+
+  <div id="modal-pix" class="modal">
+    <div class="modal-content">
+      <button class="modal-close" id="btn-fechar-pix" type="button">×</button>
+
+      <p class="modal-label">Presente em dinheiro</p>
+      <h2>Contribuição via PIX</h2>
+      <p>Contribuições a partir de R$ 100,00</p>
+
+      <div class="input-pix-container">
+        <span>R$</span>
+        <input type="number" id="valor-pix" placeholder="100,00" min="100">
+      </div>
+
+      <p id="aviso-valor">
+        O valor mínimo para esta opção é de R$ 100,00.
+      </p>
+
+      <div id="area-qrcode" style="display: none;"></div>
+
+      <button id="btn-gerar-pix" class="btn-primario">
+        Gerar QR Code
+      </button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>
